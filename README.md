@@ -29,37 +29,24 @@ Full PDFs: [the demo deck](examples/demo.pdf) and
 
 ## Install
 
-Requires Typst 0.15 or later.
+Nothing to install: import it, and Typst fetches it. It needs Typst 0.15 or later.
 
-```bash
-git clone https://github.com/Qazalbash/mules.git
+```typ
+#import "@preview/mules:0.1.0": *
 ```
-
-```bash
-cd mules && make install
-```
-
-`make install` links the checkout into Typst's local packages, so that any file on
-the machine can `#import "@local/mules:0.1.0": *`. To do it by hand, link or copy
-the repository to `{data-dir}/typst/packages/local/mules/0.1.0`, where `{data-dir}`
-is `~/.local/share` on Linux, `~/Library/Application Support` on macOS and
-`%APPDATA%` on Windows.
-
-Without installing, copy `lib.typ` and `src/` beside a deck and
-`#import "lib.typ": *`.
 
 ## A deck
 
 Start from the template:
 
 ```bash
-typst init @local/mules:0.1.0 my-talk
+typst init @preview/mules:0.1.0 my-talk
 ```
 
 or write one:
 
 ```typ
-#import "@local/mules:0.1.0": *
+#import "@preview/mules:0.1.0": *
 
 #show: deck.with(total: true)
 
@@ -116,6 +103,8 @@ The [guide](docs/guide.md) describes each, with every argument.
 ## Changing the look
 
 ```typ
+#import "@preview/mules:0.1.0": *
+
 #show: deck.with(
   accent: coral,                    // the first colour
   palette: (coral, sage),           // the parts' colours in turn
@@ -128,11 +117,11 @@ The [guide](docs/guide.md) describes each, with every argument.
 
 ## Developing
 
-```bash
-make          # compile the examples
-make check    # ... and the template, as slides and as a script
-make logo      # the logo and the square icon (logo/logo.*, logo/icon.*), from logo/logo.typ
-```
+To work on the theme, clone [the repository](https://github.com/Qazalbash/mules).
+Its Makefile compiles the examples (`make`), checks that the template compiles as
+slides and as a script (`make check`), draws the logo (`make logo`) and the
+thumbnail (`make thumbnail`), and links the checkout as `@local/mules`
+(`make install`), so that a deck can be tried against it.
 
 ## License
 

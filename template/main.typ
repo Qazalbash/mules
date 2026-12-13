@@ -5,7 +5,7 @@
 //
 // The second command makes the script of the talk from the #say after each slide.
 
-#import "@local/mules:0.1.0": *
+#import "@preview/mules:0.1.0": *
 
 #show: deck.with(
   // accent: indigo,           // indigo, amber, coral, sage, or any colour

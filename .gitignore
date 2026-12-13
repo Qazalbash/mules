@@ -2,3 +2,4 @@
 !examples/*.pdf
 .check/
 !logo/*.pdf
+dist/

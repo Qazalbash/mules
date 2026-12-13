@@ -13,7 +13,7 @@
 Everything below is imported with
 
 ```typ
-#import "@local/mules:0.1.0": *
+#import "@preview/mules:0.1.0": *
 ```
 
 ## The deck
@@ -305,7 +305,7 @@ once:
 The theme began as a single file copied from deck to deck. A deck written for it
 needs these changes:
 
-- `#import "theme.typ": *` becomes `#import "@local/mules:0.1.0": *`.
+- `#import "theme.typ": *` becomes `#import "@preview/mules:0.1.0": *`.
 - The script's pictures: `--input slides=deck.pdf` is gone; give the deck
   `preview: path("deck.pdf")` instead. `--input script=true` is as it was.
 - A deck's own `kept` and `see-appendix` become `keep` and `slides-of`.

@@ -4,14 +4,14 @@ version = "0.1.0"
 entrypoint = "lib.typ"
 authors = ["Meesum Qazalbash"]
 license = "Apache-2.0"
-description = "A quiet, journal-style slide theme for Typst."
+description = "Quiet, journal-style slides with a speaker's script."
 repository = "https://github.com/Qazalbash/mules"
 keywords = ["presentation", "slides", "theme", "talk", "speaker notes"]
 categories = ["presentation"]
 compiler = "0.15.0"
-exclude = ["examples", "docs", "logo", "Makefile", ".gitignore"]
+exclude = ["examples", "docs", "logo"]
 
 [template]
 path = "template"
 entrypoint = "main.typ"
-thumbnail = "logo/icon.png"
+thumbnail = "thumbnail.png"
