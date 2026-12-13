@@ -131,7 +131,6 @@ The [guide](docs/guide.md) describes each, with every argument.
 ```bash
 make          # compile the examples
 make check    # ... and the template, as slides and as a script
-make thumbnail
 make logo      # the logo and the square icon (logo/logo.*, logo/icon.*), from logo/logo.typ
 ```
 

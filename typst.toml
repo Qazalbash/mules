@@ -14,4 +14,4 @@ exclude = ["examples", "docs", "logo", "Makefile", ".gitignore"]
 [template]
 path = "template"
 entrypoint = "main.typ"
-thumbnail = "thumbnail.png"
+thumbnail = "logo/icon.png"
