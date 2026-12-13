@@ -125,4 +125,4 @@ thumbnail (`make thumbnail`), and links the checkout as `@local/mules`
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE).
+MIT-0: use it, the template included, without attribution. See [LICENSE](LICENSE).
