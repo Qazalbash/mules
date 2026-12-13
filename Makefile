@@ -11,9 +11,14 @@ LOCAL   := $(DATA)/typst/packages/local/mules
 
 .PHONY: examples install uninstall logo thumbnail bundle check
 
+# The template imports @preview/mules; these compile it against this checkout.
+LINK := mkdir -p .check/preview/mules && ln -sfn $(CURDIR) .check/preview/mules/$(VERSION)
+
 examples:
-	typst compile --root . examples/demo.typ
-	typst compile --root . --input script=true examples/demo.typ examples/demo-script.pdf
+	$(LINK)
+	typst compile --package-path .check examples/demo.typ
+	typst compile --package-path .check --input script=true examples/demo.typ examples/demo-script.pdf
+	rm -rf .check
 
 install:
 	mkdir -p $(LOCAL)
@@ -30,9 +35,6 @@ logo:
 	typst compile --root . --input icon=true logo/logo.typ logo/icon.svg
 	typst compile --root . --input icon=true logo/logo.typ logo/icon.pdf
 	typst compile --root . --input icon=true --ppi 260 logo/logo.typ logo/icon.png
-
-# The template imports @preview/mules; these compile it against this checkout.
-LINK := mkdir -p .check/preview/mules && ln -sfn $(CURDIR) .check/preview/mules/$(VERSION)
 
 thumbnail:
 	$(LINK)
