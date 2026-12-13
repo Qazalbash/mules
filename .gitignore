@@ -1,3 +1,4 @@
 *.pdf
 !examples/*.pdf
 .check/
+!logo/*.pdf

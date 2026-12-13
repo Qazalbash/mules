@@ -9,7 +9,7 @@ repository = "https://github.com/Qazalbash/mules"
 keywords = ["presentation", "slides", "theme", "talk", "speaker notes"]
 categories = ["presentation"]
 compiler = "0.15.0"
-exclude = ["examples", "docs", "Makefile", ".gitignore"]
+exclude = ["examples", "docs", "logo", "Makefile", ".gitignore"]
 
 [template]
 path = "template"

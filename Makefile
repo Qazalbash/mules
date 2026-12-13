@@ -2,12 +2,13 @@
 # make install    link the package as @local/mules, so that any deck can import it
 # make uninstall  remove that link
 # make thumbnail  the pictures the README and the template show
+# make logo       the logo, as SVG, PDF and PNG
 
 VERSION := $(shell sed -n 's/^version = "\(.*\)"/\1/p' typst.toml)
 DATA    := $(or $(XDG_DATA_HOME),$(HOME)/.local/share)
 LOCAL   := $(DATA)/typst/packages/local/mules
 
-.PHONY: examples install uninstall thumbnail check
+.PHONY: examples install uninstall thumbnail logo check
 
 examples:
 	typst compile --root . examples/demo.typ
@@ -23,6 +24,11 @@ uninstall:
 
 thumbnail:
 	typst compile --root . --pages 1 --ppi 120 examples/demo.typ thumbnail.png
+
+logo:
+	typst compile --root . logo/logo.typ logo/logo.svg
+	typst compile --root . logo/logo.typ logo/logo.pdf
+	typst compile --root . --ppi 300 logo/logo.typ logo/logo.png
 
 # The template compiles against this checkout, as slides and as a script.
 check: examples

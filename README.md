@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo/logo.svg" alt="mules" width="440">
+</p>
+
 # mules
 
 A [Typst](https://typst.app) theme for slides in the manner of a well-made journal:
@@ -130,6 +134,7 @@ The [guide](docs/guide.md) describes each, with every argument.
 make          # compile the examples
 make check    # ... and the template, as slides and as a script
 make thumbnail
+make logo      # logo/logo.svg, .pdf and .png, from logo/logo.typ
 ```
 
 ## License
