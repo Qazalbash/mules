@@ -139,7 +139,7 @@
   width: 100% + 2 * side,
   height: 100% + above + below,
   clip: true,
-  layout(page => draw(page.height / 16.7)),
+  layout(page => block(width: 100%, height: 100%, draw(page.height / 16.7))),
 ))
 // A circle about a corner of the layer.
 #let corner(at, radius, ..style) = place(
@@ -233,7 +233,6 @@
   if big {
     set text(size: 1.14em)
     set list(spacing: 1em)
-    set enum(spacing: 1em)
     body
   } else { body }
   if align != bottom { v(1fr) }
